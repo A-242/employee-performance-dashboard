@@ -4,24 +4,24 @@ Project Overview
 
 This project analyzes employee data using Microsoft Excel.
 
-Skills Used
+Skills Used :
 
-Excel formulas (IF, COUNTIF)
+* Excel formulas (IF, COUNTIF)
 
-VLOOKUP / XLOOKUP
+* VLOOKUP & XLOOKUP
 
-Pivot Tables
+* Pivot Tables
 
-Data visualization (charts)
+* Data visualization (charts)
 
-Key Insights
+Key Insights:
 
-Majority of employees fall under "Good" performance
+* Majority of employees fall under "Good" performance
 
-Salary distribution varies across departments
+* Salary distribution varies across departments
 
-High performers are concentrated in specific roles
+* High performers are concentrated in specific roles
 
-File
+File:
 
 Employee_Performance_Dashboard.xlsx
